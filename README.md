@@ -31,11 +31,6 @@
 🔹 **ScoreBreak** – GraphQL/Apollo-powered sports video indexing & real-time messaging.  
 🔹 **CSD Accessibility Tools** – Ember apps with scheduling, interpreter picker, and WCAG compliance.  
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=goldenTom5&repo=fetch-mate&theme=radical" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=goldenTom5&repo=nyserda-iedr&theme=radical" />
-</p>
-
 ---
 
 ## 📊 GitHub Analytics
